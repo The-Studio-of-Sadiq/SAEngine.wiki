@@ -19,11 +19,13 @@ calculations or published examples. Most of SAEngine is built; much of it is not
 
 ## Next, in order
 
-1. **Shared editing actions and terminal commands** — every editing action as a command, so a
-   project can be driven from the terminal.
+1. **Shared editing actions and terminal commands** (in progress) — every editing action as a
+   command, so a project can be driven from the terminal, a script or the AI.
 2. **AI assistant** — in the title-bar chat, on the same actions; Copilot sign-in or your own key.
-3. **Feature parity matrix** — feature by feature against ETABS, SAP2000, STAAD.Pro, SAFE, Revit,
-   AutoCAD and Robot, each with the benchmark that proves it.
+3. **Close the gaps of the [feature parity matrix](https://github.com/The-Studio-of-Sadiq/SAEngine/blob/beta/docs/parity-matrix.md)**
+   — 341 features compared with ETABS, SAP2000, STAAD.Pro, SAFE, Robot, Revit, AutoCAD and MEP
+   tools: 119 verified, 152 built but untested, 41 partial, 22 missing. First: skewed grids,
+   user-defined load cases, long-term slab deflection, and verifying what is built.
 4. **Depth tests** — verification examples for every advanced analysis, large models, installer
    tests, three engineers co-editing.
 

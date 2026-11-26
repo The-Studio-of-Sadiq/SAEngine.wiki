@@ -34,4 +34,5 @@ quantities and the calculation report, in one window. Projects stay on your comp
 - Downloads: [Releases](https://github.com/The-Studio-of-Sadiq/SAEngine/releases)
 - Plan and progress: [SAEngine project board](https://github.com/orgs/The-Studio-of-Sadiq/projects/8)
 - The full user manual: [docs/manual](https://github.com/The-Studio-of-Sadiq/SAEngine/tree/beta/docs/manual)
-  (written for version 0.0.42; it is being updated to the current layout)
+  for version 0.0.52 (Alpha 3) and later, also as one
+  [PDF](https://github.com/The-Studio-of-Sadiq/SAEngine/blob/beta/docs/manual/SAEngine-User-Manual.pdf)
